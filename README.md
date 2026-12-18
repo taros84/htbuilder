@@ -6,8 +6,8 @@
 | Gradle | **9.6.0** |
 | Kotlin | **2.3.20** |
 | KSP | **2.3.12** |
-| HtBuilder Annotations | **1.0.10** |
-| HtBuilder Processor | **1.0.10** |
+| HtBuilder Annotations | **1.0.11** |
+| HtBuilder Processor | **1.0.11** |
 
 ### Gradle Plugin Configuration
 
@@ -282,8 +282,8 @@ Add the following dependencies to your module-level `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("io.github.taros84:htdata-annotations:1.0.10")
-    ksp("io.github.taros84:htdata-processor:1.0.10")
+    implementation("io.github.taros84:htdata-annotations:1.0.11")
+    ksp("io.github.taros84:htdata-processor:1.0.11")
 }
 ```
 
@@ -321,7 +321,7 @@ For Maven projects, add the annotations dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.taros84</groupId>
     <artifactId>htdata-annotations</artifactId>
-    <version>1.0.10</version>
+    <version>1.0.11</version>
 </dependency>
 ```
 
@@ -333,8 +333,8 @@ HtBuilder is published under the following Maven coordinates:
 
 | Artifact | Version |
 |---|---|
-| `htdata-annotations` | `1.0.10` |
-| `htdata-processor` | `1.0.10` |
+| `htdata-annotations` | `1.0.11` |
+| `htdata-processor` | `1.0.11` |
 
 **Group ID:** `io.github.taros84`
 
